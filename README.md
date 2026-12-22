@@ -19,3 +19,4 @@
 | Clase 12 | 10 de noviembre | [Ver Grabación](https://uammx.zoom.us/rec/share/DL5nBN4PMkg7r33T09we-tLBoOlgZl_yUPlNe92HZqct_xqnlLTwhlXRsH76qBRd.JVZ3UUJ_xh7MPkOo?startTime=1794358029000) | `*1WUDs%c` |
 | Clase 13 | 17 de noviembre | [Ver Grabación](https://uammx.zoom.us/rec/share/4C8G0rHwhb_mZ0FxKGLhcGx3Ogk8IbmtFVHkcq4RNbj7Rz0e5YiTSDi0b4u7HNmE.kdtBv9_jDRKHIvgl?startTime=1794962715000) | `#UT3**VG` |
 | Clase 14 | 16 de diciembre | [Ver Grabación](https://uammx.zoom.us/rec/share/1pS3W0tNml-qLt-TP9wuLXxM-uPWdIVifyGiLDB7NZp81Cvtkw76_1nMH4EmJYwl.3eU-68plp_Fo37ng?startTime=1797471464000) | `c7d5?1+K` |
+| Clase 15 | 21 de diciembre | [Ver Grabación](https://uammx.zoom.us/rec/share/TcwSVTpxjOtj0qxOYvkCZh6GaKeBWErTM6oKi2KsOMT5uva_BcsdBjMHParqF-od.mFQ4dKm74SX93qG5?startTime=1797903744000) | `*j9gA4+w` |
